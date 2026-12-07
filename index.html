@@ -6,6 +6,7 @@
 <title>The Fashion Laundry</title>
 <meta name="claude:search" content="Sito web di una tintoria e lavanderia industriale per la moda a Somma Vesuviana. Si leggono chi è l'azienda, le lavorazioni (tintura in capo, lavaggi ed effetti, laser, ozono, enzimi), per chi lavora, una galleria di foto del reparto e dei capi e un modulo di contatto. Stile sobrio in bianco e indaco, con grandi foto di denim e lavatrici industriali.">
 <meta name="description" content="T.A.C. S.r.l. – The Fashion Laundry: tintura in capo, lavaggi ed effetti per brand e confezionisti. Laser, ozono ed enzimi. Somma Vesuviana (NA).">
+<link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,700;112,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -36,18 +37,20 @@ a{color:inherit}
 <style>
 .nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:12px max(5vw,16px)}
-.brand{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:800;font-size:19px;text-decoration:none;letter-spacing:-.01em}
-.brand span{color:var(--thread)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:42px;height:42px;flex:none}
+.brand b{display:block;font-family:Archivo,sans-serif;font-stretch:112%;font-weight:800;font-size:19px;letter-spacing:-.01em;line-height:1.1}
+.brand small{display:block;font-size:12.5px;font-weight:500;color:var(--soft);line-height:1.2}
 .links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px;font-weight:500}
 .links a{text-decoration:none;padding:10px 0}
 .links a:hover{color:var(--indigo)}
 .links .cta{background:var(--indigo);color:#fff;padding:10px 16px;border-radius:2px}
 .links .cta:hover{color:#fff;background:color-mix(in srgb,var(--indigo) 85%,#000)}
-@media(max-width:600px){.links a:not(.cta){display:none}}
+@media(max-width:600px){.links a:not(.cta){display:none}.brand b{font-size:16px}.brand img{width:36px;height:36px}.links .cta{padding:10px 12px;font-size:14px}.nav .wrap{flex-wrap:nowrap}}
 </style>
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top">The Fashion Laundry<span>.</span></a>
+    <a class="brand" href="#top"><img src="img/logo-256.png" alt="Logo T.A.C. S.r.l., lavanderia e tintoria industriale" width="42" height="42"><span><b>The Fashion Laundry</b><small>un marchio di T.A.C. S.r.l.</small></span></a>
     <nav class="links" aria-label="Menu">
       <a href="#chi-siamo">Chi siamo</a>
       <a href="#lavorazioni">Lavorazioni</a>
@@ -249,10 +252,12 @@ textarea{min-height:140px;resize:vertical}
 .foot{background:#111318;color:#c9ced8;font-size:15px}
 .foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;padding-block:28px}
 .foot b{color:#fff;font-family:Archivo,sans-serif;font-stretch:112%}
+.foot .who{display:flex;align-items:center;gap:14px}
+.foot img{width:56px;height:56px;flex:none}
 </style>
 <footer class="foot">
   <div class="wrap band" style="padding-block:28px">
-    <span><b>T.A.C. S.r.l.</b> – The Fashion Laundry · Via Colle 105, 80049 Somma Vesuviana (Napoli), Italia · P. IVA 08637351217</span>
+    <span class="who"><img src="img/logo-256.png" alt="" width="56" height="56"><span><b>T.A.C. S.r.l.</b> – Lavanderia e tintoria industriale<br>The Fashion Laundry · Via Colle 105, 80049 Somma Vesuviana (Napoli), Italia · P. IVA 08637351217</span></span>
     <span>© 2026 T.A.C. S.r.l.</span>
   </div>
 </footer>
