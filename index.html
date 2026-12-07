@@ -213,6 +213,12 @@ a{color:inherit}
 .card{border-left:4px solid var(--indigo);padding:4px 0 4px 18px;margin-bottom:22px}
 .card b{display:block;font-size:15px;color:var(--soft);font-weight:500}
 .card a,.card span{font-size:19px;font-weight:600;overflow-wrap:anywhere}
+.social{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.social a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1.5px solid var(--indigo);border-radius:999px;text-decoration:none;font-size:15px;font-weight:600}
+.social a:hover{background:var(--indigo);color:#fff}
+.social a span{font-weight:400;color:var(--soft)}
+.social a:hover span{color:#dfe5f2}
+.card .social a,.card .social a span{font-size:15px;white-space:nowrap;overflow-wrap:normal}
 form{display:grid;gap:14px;background:var(--indigo-2);padding:clamp(20px,3vw,32px)}
 .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
 label{display:grid;gap:6px;font-size:15px;font-weight:600}
@@ -233,6 +239,12 @@ textarea{min-height:140px;resize:vertical}
       <p>Avete capi che aspettano un colore o una storia? Scriveteci il tipo di capo, la quantità e l'effetto che avete in mente: il resto lo costruiamo insieme.</p>
       <div class="card"><b>Dove siamo</b><span>Via Colle 105, 80049 Somma Vesuviana (Napoli)</span></div>
       <div class="card"><b>Email</b><a href="mailto:tacsrl.amministrazione@outlook.it">tacsrl.amministrazione@outlook.it</a></div>
+      <div class="card"><b>Seguiteci</b>
+        <div class="social">
+          <a href="https://www.instagram.com/tac_thefashionlaundry" target="_blank" rel="noopener">Instagram <span>@tac_thefashionlaundry</span></a>
+          <a href="https://www.tiktok.com/@lavanderia_industriale" target="_blank" rel="noopener">TikTok <span>@lavanderia_industriale</span></a>
+        </div>
+      </div>
     </div>
     <form id="form" novalidate>
       <div class="row">
@@ -252,13 +264,16 @@ textarea{min-height:140px;resize:vertical}
 .foot{background:#111318;color:#c9ced8;font-size:15px}
 .foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;padding-block:28px}
 .foot b{color:#fff;font-family:Archivo,sans-serif;font-stretch:112%}
-.foot .who{display:flex;align-items:center;gap:14px}
+.foot .firm{display:flex;align-items:center;gap:14px}
 .foot img{width:56px;height:56px;flex:none}
+.foot .soc{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.foot .soc a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.foot .firm{flex-direction:column;align-items:flex-start}}
 </style>
 <footer class="foot">
   <div class="wrap band" style="padding-block:28px">
-    <span class="who"><img src="img/logo-256.png" alt="" width="56" height="56"><span><b>T.A.C. S.r.l.</b> – Lavanderia e tintoria industriale<br>The Fashion Laundry · Via Colle 105, 80049 Somma Vesuviana (Napoli), Italia · P. IVA 08637351217</span></span>
-    <span>© 2026 T.A.C. S.r.l.</span>
+    <span class="firm"><img src="img/logo-256.png" alt="" width="56" height="56"><span><b>T.A.C. S.r.l.</b> – Lavanderia e tintoria industriale<br>The Fashion Laundry · Via Colle 105, 80049 Somma Vesuviana (Napoli), Italia · P. IVA 08637351217</span></span>
+    <span class="soc"><a href="https://www.instagram.com/tac_thefashionlaundry" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@lavanderia_industriale" target="_blank" rel="noopener">TikTok</a><span>© 2026 T.A.C. S.r.l.</span></span>
   </div>
 </footer>
 
