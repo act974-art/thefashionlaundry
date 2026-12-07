@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Fashion Laundry</title>
+<meta name="claude:search" content="Sito web di una tintoria e lavanderia industriale per la moda a Somma Vesuviana. Si leggono chi è l'azienda, le lavorazioni (tintura in capo, lavaggi ed effetti, laser, ozono, enzimi), per chi lavora, una galleria di foto del reparto e dei capi e un modulo di contatto. Stile sobrio in bianco e indaco, con grandi foto di denim e lavatrici industriali.">
+<meta name="description" content="T.A.C. S.r.l. – The Fashion Laundry: tintura in capo, lavaggi ed effetti per brand e confezionisti. Laser, ozono ed enzimi. Somma Vesuviana (NA).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,700;112,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, sobrio: un'azienda che lavora per la moda, poche parole e foto vere
+   IDEA il cartellino di lavorazione appeso al capo: indaco del denim, filo arancio delle cuciture
+   PICTURE la foto del reparto lavatrici a tutta larghezza, il nome su un cartellino indaco
+   COLOUR bianco, inchiostro #111318, indaco denim #1f3566 in fasce piene, notte #121829 per la galleria, filo #c46a1c solo sui dettagli
+   TYPE Archivo largo 800 per i titoli + Inter per il testo
+   LAYOUT foto a tutta larghezza con cartellino in basso a sinistra; sotto, bande piene; al telefono tutto in colonna */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#111318,#eceef2);--soft:light-dark(#4b5160,#a9afbd);--indigo:light-dark(#1f3566,#2b4a86);--indigo-2:light-dark(#f2f2f0,#171a21);--night:#121829;--thread:light-dark(#c46a1c,#e08a3c);--line:light-dark(#dfe3ea,#2a2f3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Arial Narrow",Arial,sans-serif;font-stretch:112%;font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.2vw,48px)}
+p{margin:0 0 1em;max-width:62ch}
+img{max-width:100%;display:block}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+:focus-visible{outline:3px solid var(--thread);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:12px max(5vw,16px)}
+.brand{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:800;font-size:19px;text-decoration:none;letter-spacing:-.01em}
+.brand span{color:var(--thread)}
+.links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px;font-weight:500}
+.links a{text-decoration:none;padding:10px 0}
+.links a:hover{color:var(--indigo)}
+.links .cta{background:var(--indigo);color:#fff;padding:10px 16px;border-radius:2px}
+.links .cta:hover{color:#fff;background:color-mix(in srgb,var(--indigo) 85%,#000)}
+@media(max-width:600px){.links a:not(.cta){display:none}}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">The Fashion Laundry<span>.</span></a>
+    <nav class="links" aria-label="Menu">
+      <a href="#chi-siamo">Chi siamo</a>
+      <a href="#lavorazioni">Lavorazioni</a>
+      <a href="#lavori">I nostri lavori</a>
+      <a class="cta" href="#contatti">Contattaci</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;background:#0f1115}
+.hero img{width:100%;height:clamp(420px,72vh,760px);object-fit:cover;object-position:center 60%}
+.tag{position:absolute;left:max(5vw,16px);bottom:clamp(24px,5vw,56px);background:var(--indigo);color:#fff;padding:clamp(22px,3vw,36px) clamp(22px,3vw,40px) clamp(24px,3vw,36px);max-width:min(560px,calc(100% - 32px));box-shadow:0 18px 40px -20px rgba(0,0,0,.6)}
+.tag::before{content:"";position:absolute;top:16px;right:18px;width:14px;height:14px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 3px color-mix(in srgb,#000 25%,transparent)}
+.tag::after{content:"";position:absolute;inset:8px;border:1.5px dashed color-mix(in srgb,#fff 45%,transparent);pointer-events:none}
+.tag h1{font-size:clamp(40px,6vw,72px);color:#fff}
+.tag p{margin:14px 0 22px;font-size:clamp(17px,1.6vw,20px);color:#e3e9f5}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:#fff;color:#111318;font-weight:600;text-decoration:none;border-radius:2px}
+.btn:hover{background:#f3e3d4}
+.where{position:absolute;right:max(5vw,16px);top:20px;color:#fff;font-size:14px;background:rgba(15,17,21,.6);padding:6px 12px}
+@media(max-width:600px){.hero img{height:300px}.tag{position:relative;left:auto;bottom:auto;max-width:none;margin:0}.where{top:12px}}
+</style>
+<section class="hero" id="top">
+  <img src="img/reparto.jpg" alt="Il reparto lavaggi: due file di lavatrici industriali blu lungo un corridoio">
+  <span class="where">Somma Vesuviana (NA)</span>
+  <div class="tag">
+    <h1>The Fashion Laundry</h1>
+    <p>Dove il tessuto incontra l'acqua, il colore e il tempo. Tintoria e lavanderia industriale per la moda, T.A.C. S.r.l.</p>
+    <a class="btn" href="#contatti">Contattaci</a>
+  </div>
+</section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.about h2{margin-bottom:24px}
+.about .lead{font-size:clamp(19px,1.8vw,22px);line-height:1.5}
+.about figure{margin:0;position:relative}
+.about figure img{width:100%;aspect-ratio:1/1;object-fit:cover;filter:grayscale(1)}
+.about figcaption{font-size:14px;color:var(--soft);margin-top:10px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px;margin-top:28px;padding:0;list-style:none}
+.facts li{border-top:3px solid var(--indigo);padding-top:10px;font-weight:600;font-size:16px}
+.facts li span{display:block;font-weight:400;color:var(--soft);font-size:15px}
+@media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="chi-siamo">
+  <div class="wrap">
+    <div>
+      <h2>Chi siamo</h2>
+      <p class="lead">Ogni capo arriva da noi già cucito, ma non ancora compiuto. In T.A.C. S.r.l., tintoria e lavanderia industriale per conto terzi, gli diamo il colore, il carattere e l'aria vissuta che lo rendono pronto per il negozio.</p>
+      <p>Ogni sfumatura nasce da una ricetta scritta e custodita, perché un tono, una volta trovato, possa tornare identico, lotto dopo lotto, stagione dopo stagione.</p>
+      <ul class="facts">
+        <li>Conto terzi<span>al servizio di brand e confezionisti</span></li>
+        <li>Capi finiti<span>tinti, lavati, rifiniti</span></li>
+        <li>Ricette custodite<span>il colore che ritorna uguale</span></li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/vasche.jpg" alt="Carrelli in acciaio pieni di capi davanti alle macchine del reparto">
+      <figcaption>Il reparto, nel silenzio tra un carico e l'altro.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+.work{background:var(--indigo);color:#fff}
+.work .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.work h2{color:#fff;margin-bottom:12px}
+.work .intro{color:#dbe3f2}
+.list{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid rgba(255,255,255,.28)}
+.list li{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:6px 24px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.28)}
+.list h3{font-size:22px;color:#fff;display:flex;align-items:center;gap:10px}
+.list h3::before{content:"";flex:none;width:18px;height:0;border-top:2px dashed var(--thread)}
+.list p{margin:0;color:#e3e9f5}
+.work .pics{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;position:sticky;top:88px}
+.work .pics img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.work .pics img:first-child{grid-column:1/-1;aspect-ratio:16/10}
+@media(max-width:860px){.work .wrap{grid-template-columns:minmax(0,1fr)}.work .pics{position:static}}
+@media(max-width:520px){.list li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band work" id="lavorazioni">
+  <div class="wrap">
+    <div>
+      <h2>Le nostre lavorazioni</h2>
+      <p class="intro">Dal primo bagno di colore all'ultimo segno del tempo, ogni partita segue la voce del cliente e la mano di chi la lavora.</p>
+      <ul class="list">
+        <li><h3>Tintura in capo</h3><p>Il capo finito si immerge nel colore scelto dal cliente e ne riemerge con la tinta esatta del suo codice, fibra dopo fibra.</p></li>
+        <li><h3>Lavaggi ed effetti</h3><p>Carteggiatura, baffi, spruzzo e lavaggi su misura: piccoli gesti che scrivono sul tessuto una storia che non ha ancora vissuto.</p></li>
+        <li><h3>Laser</h3><p>La luce disegna sul tessuto effetti e motivi precisi, senza mai toccarlo.</p></li>
+        <li><h3>Ozono</h3><p>Schiariture e finissaggi in cui il colore si apre e si fa più leggero.</p></li>
+        <li><h3>Enzimi</h3><p>Una mano morbida e un aspetto vissuto, come quello di un capo amato a lungo.</p></li>
+      </ul>
+    </div>
+    <div class="pics">
+      <img src="img/beige.jpg" alt="Pantalone beige con nastro adesivo e segni a pennarello che indicano dove fare l'effetto">
+      <img src="img/forbici.jpg" alt="Tasca di un jeans vista da vicino con un paio di forbicine">
+      <img src="img/consumato.jpg" alt="Jeans con effetto consumato e strappi">
+    </div>
+  </div>
+</section>
+
+<style>
+.who .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
+.who img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.who .lead{font-size:clamp(19px,1.8vw,22px);line-height:1.5}
+.steps{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px}
+.steps li{display:flex;gap:12px;align-items:baseline}
+.steps li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--thread);transform:translateY(-1px)}
+@media(max-width:760px){.who .wrap{grid-template-columns:minmax(0,1fr)}.who img{order:2}}
+</style>
+<section class="band who" id="clienti">
+  <div class="wrap">
+    <img src="img/cornice.jpg" alt="Jeans grigio con effetto delavé e schizzi di colore, appoggiato dentro una cornice di legno">
+    <div>
+      <h2>Per chi lavoriamo</h2>
+      <p class="lead" style="margin-top:24px">Lavoriamo accanto a brand di moda e confezionisti che cercano, per la tintura e il lavaggio, un partner su cui contare. Dalle produzioni di serie ai campionari che anticipano la stagione, ogni capo riceve la stessa attenzione.</p>
+      <ul class="steps">
+        <li>Ci affidate i capi, con il colore o l'effetto che avete immaginato.</li>
+        <li>Studiamo la ricetta e la lavorazione giusta, e la custodiamo per ritrovarla ogni volta.</li>
+        <li>Vi restituiamo capi unici, pronti a raccontarsi.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.gallery{background:var(--night);color:#fff}
+.gallery h2{color:#fff}
+.ghead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:24px}
+.arrows{display:flex;gap:8px}
+.arrows button{width:48px;height:48px;border:1.5px solid rgba(255,255,255,.7);background:transparent;color:#fff;font-size:20px;cursor:pointer;border-radius:2px}
+.arrows button:hover{background:#fff;color:var(--night)}
+.track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.track figure{flex:0 0 clamp(240px,32vw,400px);margin:0;scroll-snap-align:start}
+.track img{width:100%;aspect-ratio:1/1;object-fit:cover;background:var(--line)}
+.track figcaption{font-size:14px;color:#c3cad8;margin-top:8px}
+.track figcaption::before{content:"";display:inline-block;width:14px;border-top:2px dashed var(--thread);margin-right:8px;vertical-align:middle}
+</style>
+<section class="band gallery" id="lavori">
+  <div class="wrap">
+    <div class="ghead">
+      <h2>I nostri lavori</h2>
+      <div class="arrows"><button type="button" id="prev" aria-label="Foto precedente">&larr;</button><button type="button" id="next" aria-label="Foto successiva">&rarr;</button></div>
+    </div>
+    <div class="track" id="track" tabindex="0" aria-label="Galleria di foto">
+      <figure><img src="img/cornice.jpg" alt="Jeans grigio delavé con schizzi di colore" loading="lazy"><figcaption>Un grigio che ricorda la pietra</figcaption></figure>
+      <figure><img src="img/consumato.jpg" alt="Jeans con effetto consumato e strappi" loading="lazy"><figcaption>Il tempo, scritto sul denim</figcaption></figure>
+      <figure><img src="img/lente.jpg" alt="Cucitura di un jeans vista con la lente" loading="lazy"><figcaption>La cucitura, sotto la lente</figcaption></figure>
+      <figure><img src="img/beige.jpg" alt="Pantalone beige con indicazioni per l'effetto" loading="lazy"><figcaption>Il segno che guida la mano</figcaption></figure>
+      <figure><img src="img/passante.jpg" alt="Passante della cintura di un jeans lavato" loading="lazy"><figcaption>Un dettaglio, dopo il bagno</figcaption></figure>
+      <figure><img src="img/forbici.jpg" alt="Tasca di un jeans con forbicine" loading="lazy"><figcaption>L'ultima rifinitura, a mano</figcaption></figure>
+      <figure><img src="img/macchine.jpg" alt="Lavatrici industriali blu in penombra" loading="lazy"><figcaption>Le macchine, in penombra</figcaption></figure>
+      <figure><img src="img/vasche.jpg" alt="Carrelli pieni di capi davanti alle macchine" loading="lazy"><figcaption>Capi in attesa del loro colore</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px)}
+.contact h2{margin-bottom:24px}
+.card{border-left:4px solid var(--indigo);padding:4px 0 4px 18px;margin-bottom:22px}
+.card b{display:block;font-size:15px;color:var(--soft);font-weight:500}
+.card a,.card span{font-size:19px;font-weight:600;overflow-wrap:anywhere}
+form{display:grid;gap:14px;background:var(--indigo-2);padding:clamp(20px,3vw,32px)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+label{display:grid;gap:6px;font-size:15px;font-weight:600}
+input,textarea{font:16px/1.4 Inter,system-ui,sans-serif;padding:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:2px;width:100%}
+input:focus,textarea:focus{border-color:var(--indigo);outline:none}
+textarea{min-height:140px;resize:vertical}
+.send{min-height:50px;border:0;background:var(--indigo);color:#fff;font:600 16px Inter,sans-serif;cursor:pointer;border-radius:2px}
+.send:hover{background:color-mix(in srgb,var(--indigo) 85%,#000)}
+.note{font-size:14px;color:var(--soft);margin:0}
+.err{color:#c0392b;font-size:14px;margin:0;min-height:1.2em}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contatti">
+  <div class="wrap">
+    <div>
+      <h2>Contatti</h2>
+      <p>Avete capi che aspettano un colore o una storia? Scriveteci il tipo di capo, la quantità e l'effetto che avete in mente: il resto lo costruiamo insieme.</p>
+      <div class="card"><b>Dove siamo</b><span>Via Colle, Somma Vesuviana (NA)</span></div>
+      <div class="card"><b>Email</b><a href="mailto:tacsrl.amministrazione@outlook.it">tacsrl.amministrazione@outlook.it</a></div>
+    </div>
+    <form id="form" novalidate>
+      <div class="row">
+        <label for="f-nome">Nome *<input id="f-nome" name="nome" autocomplete="name" required></label>
+        <label for="f-azienda">Azienda<input id="f-azienda" name="azienda" autocomplete="organization"></label>
+      </div>
+      <label for="f-email">Email *<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+      <label for="f-msg">Messaggio *<textarea id="f-msg" name="messaggio" required placeholder="Es. 300 pantaloni denim, tintura nero e lavaggio vintage"></textarea></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="send" type="submit">Prepara l'email</button>
+      <p class="note">Il pulsante apre il vostro programma di posta con il messaggio già scritto: basta premere Invia.</p>
+    </form>
+  </div>
+</section>
+
+<style>
+.foot{background:#111318;color:#c9ced8;font-size:15px}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;padding-block:28px}
+.foot b{color:#fff;font-family:Archivo,sans-serif;font-stretch:112%}
+</style>
+<footer class="foot">
+  <div class="wrap band" style="padding-block:28px">
+    <span><b>T.A.C. S.r.l.</b> – The Fashion Laundry · Via Colle, Somma Vesuviana (NA)</span>
+    <span>© 2026 T.A.C. S.r.l.</span>
+  </div>
+</footer>
+
+<style>
+.music{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:6;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 18px 0 14px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:var(--night);color:#fff;font:600 15px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 30px -12px rgba(0,0,0,.55)}
+.music svg{width:20px;height:20px;flex:none}
+.music .bars{display:none;gap:2px;align-items:end;height:14px}
+.music .bars i{width:3px;background:var(--thread);height:5px;animation:eq 1.1s ease-in-out infinite}
+.music .bars i:nth-child(2){animation-delay:.25s}.music .bars i:nth-child(3){animation-delay:.5s}
+.music[aria-pressed=true] .bars{display:inline-flex}
+.music[aria-pressed=true] .note{display:none}
+@keyframes eq{0%,100%{height:4px}50%{height:14px}}
+</style>
+<button class="music" id="music" type="button" aria-pressed="false" aria-label="Attiva la musica di sottofondo">
+  <svg class="note" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 18.5a2.5 2.5 0 1 1-2.5-2.5c.53 0 1.03.17 1.43.45V5.6l11-2.1v12.9a2.5 2.5 0 1 1-2.5-2.5c.53 0 1.03.17 1.43.45V7.2L9.93 8.8V18.5z"/></svg>
+  <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+  <span id="music-label">Musica</span>
+</button>
+
+
+<script>
+{
+  const track = document.getElementById('track');
+  const step = dir => {
+    const fig = track.querySelector('figure');
+    const w = fig ? fig.getBoundingClientRect().width + 14 : 300;
+    track.scrollBy({ left: dir * w, behavior: 'smooth' });
+  };
+  document.getElementById('prev').addEventListener('click', () => step(-1));
+  document.getElementById('next').addEventListener('click', () => step(1));
+  track.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+  });
+
+  const form = document.getElementById('form');
+  const err = document.getElementById('err');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    const nome = v('f-nome'), azienda = v('f-azienda'), email = v('f-email'), msg = v('f-msg');
+    if (!nome || !email || !msg) { err.textContent = 'Compilate nome, email e messaggio.'; return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { err.textContent = "Controllate l'indirizzo email."; return; }
+    err.textContent = '';
+    const subject = 'Richiesta dal sito' + (azienda ? ' – ' + azienda : '');
+    const body = msg + '\n\n' + nome + (azienda ? '\n' + azienda : '') + '\n' + email;
+    window.location.href = 'mailto:tacsrl.amministrazione@outlook.it?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
+  // Musica di sottofondo generata nel browser: parte solo se il visitatore la attiva.
+  const mBtn = document.getElementById('music');
+  const mLabel = document.getElementById('music-label');
+  let ctx = null, master = null, timer = null, nextBar = 0, bar = 0, playing = false;
+  const hz = m => 440 * 2 ** ((m - 69) / 12);
+  const chords = [[57, 60, 64, 67], [53, 57, 60, 64], [48, 52, 55, 59], [55, 59, 62, 67]];
+  const scale = [69, 72, 74, 76, 79, 81, 84];
+  let seed = 7;
+  const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const BAR = 4;
+  function pad(notes, t) {
+    const f = ctx.createBiquadFilter();
+    f.type = 'lowpass'; f.frequency.value = 900; f.Q.value = 0.4;
+    const g = ctx.createGain();
+    g.gain.setValueAtTime(0, t);
+    g.gain.linearRampToValueAtTime(0.09, t + 1.4);
+    g.gain.setValueAtTime(0.09, t + BAR - 0.6);
+    g.gain.linearRampToValueAtTime(0, t + BAR + 1.2);
+    f.connect(g); g.connect(master);
+    notes.forEach((n, i) => {
+      [-4, 4].forEach(det => {
+        const o = ctx.createOscillator();
+        o.type = 'triangle'; o.frequency.value = hz(n); o.detune.value = det + i;
+        o.connect(f); o.start(t); o.stop(t + BAR + 1.3);
+      });
+    });
+    const b = ctx.createOscillator(), bg = ctx.createGain();
+    b.type = 'sine'; b.frequency.value = hz(notes[0] - 12);
+    bg.gain.setValueAtTime(0, t);
+    bg.gain.linearRampToValueAtTime(0.12, t + 0.5);
+    bg.gain.linearRampToValueAtTime(0, t + BAR + 0.8);
+    b.connect(bg); bg.connect(master); b.start(t); b.stop(t + BAR + 0.9);
+  }
+  function pluck(n, t) {
+    const o = ctx.createOscillator(), g = ctx.createGain();
+    o.type = 'sine'; o.frequency.value = hz(n);
+    g.gain.setValueAtTime(0, t);
+    g.gain.linearRampToValueAtTime(0.07, t + 0.02);
+    g.gain.exponentialRampToValueAtTime(0.0008, t + 1.6);
+    o.connect(g); g.connect(master); g.connect(echo);
+    o.start(t); o.stop(t + 1.7);
+  }
+  let echo = null;
+  function schedule() {
+    while (nextBar < ctx.currentTime + 1) {
+      const c = chords[bar % chords.length];
+      pad(c, nextBar);
+      for (let k = 0; k < 8; k++) {
+        if (rnd() < 0.42) pluck(scale[Math.floor(rnd() * scale.length)], nextBar + k * BAR / 8);
+      }
+      nextBar += BAR; bar++;
+    }
+  }
+  async function startMusic() {
+    if (!ctx) {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) { mLabel.textContent = 'Audio non disponibile'; return; }
+      ctx = new AC();
+      master = ctx.createGain(); master.gain.value = 0;
+      const comp = ctx.createDynamicsCompressor();
+      master.connect(comp); comp.connect(ctx.destination);
+      echo = ctx.createDelay(1.5); echo.delayTime.value = 0.75;
+      const fb = ctx.createGain(); fb.gain.value = 0.35;
+      const wet = ctx.createGain(); wet.gain.value = 0.5;
+      echo.connect(fb); fb.connect(echo); echo.connect(wet); wet.connect(master);
+    }
+    await ctx.resume();
+    nextBar = ctx.currentTime + 0.1;
+    master.gain.cancelScheduledValues(ctx.currentTime);
+    master.gain.setValueAtTime(master.gain.value, ctx.currentTime);
+    master.gain.linearRampToValueAtTime(0.8, ctx.currentTime + 2.5);
+    schedule();
+    timer = setInterval(schedule, 250);
+    playing = true;
+    mBtn.setAttribute('aria-pressed', 'true');
+    mBtn.setAttribute('aria-label', 'Spegni la musica di sottofondo');
+    mLabel.textContent = 'Pausa';
+  }
+  function stopMusic() {
+    clearInterval(timer); timer = null; playing = false;
+    const t = ctx.currentTime;
+    master.gain.cancelScheduledValues(t);
+    master.gain.setValueAtTime(master.gain.value, t);
+    master.gain.linearRampToValueAtTime(0, t + 0.8);
+    setTimeout(() => { if (!playing) ctx.suspend(); }, 900);
+    mBtn.setAttribute('aria-pressed', 'false');
+    mBtn.setAttribute('aria-label', 'Attiva la musica di sottofondo');
+    mLabel.textContent = 'Musica';
+  }
+  mBtn.addEventListener('click', () => {
+    try { playing ? stopMusic() : startMusic().catch(() => { mLabel.textContent = 'Audio non disponibile'; }); }
+    catch (e) { mLabel.textContent = 'Audio non disponibile'; }
+  });
+}
+</script>
+</body>
+</html>
