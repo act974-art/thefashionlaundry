@@ -262,6 +262,88 @@ a{color:inherit}
 </section>
 
 <style>
+.special{background:var(--paper)}
+.special .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 48px;margin-bottom:clamp(28px,4vw,48px)}
+.special .intro{color:var(--soft);font-size:clamp(17px,1.6vw,20px);margin:0;max-width:34em}
+.sps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:16px}
+.sp{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:14px 14px 20px;transition:transform .3s,box-shadow .3s}
+.sp:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(16,32,47,.12)}
+.sw{height:120px;border-radius:12px;margin-bottom:14px;position:relative;overflow:hidden}
+.sw::after{content:"";position:absolute;inset:0;background:var(--twill)}
+.sp h3{font-size:21px;color:var(--ink)}
+.sp .it{margin:2px 0 8px;font-size:14px;font-weight:600;color:var(--denim);text-transform:uppercase;letter-spacing:.04em}
+.sp p{margin:0;font-size:15.5px;line-height:1.55;color:var(--soft)}
+.sp a{color:var(--denim);font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .sp .it,:root:not([data-theme=light]) .sp a{color:var(--sun)}}
+:root[data-theme=dark] .sp .it,:root[data-theme=dark] .sp a{color:var(--sun)}
+</style>
+<section class="band special" id="trattamenti">
+  <div class="wrap">
+    <div class="top rise">
+      <h2>Trattamenti speciali</h2>
+      <p class="intro">Quando un capo deve raccontare una storia precisa, entrano in scena i trattamenti speciali. Ogni effetto nasce sul campione e torna identico su tutta la partita.</p>
+    </div>
+    <div class="sps">
+      <article class="sp rise">
+        <div class="sw" style="background:radial-gradient(circle at 30% 30%,#e6ebf2 0 12%,transparent 26%),radial-gradient(circle at 70% 60%,#dfe5ee 0 10%,transparent 24%),radial-gradient(circle at 40% 80%,#d4dbe6 0 9%,transparent 22%),#7d8fb0" aria-hidden="true"></div>
+        <h3>Acid Wash</h3><p class="it">lavaggio marmorizzato</p>
+        <p>Schiariture improvvise e marmorizzate, come un ricordo degli anni Ottanta che torna in superficie.</p>
+      </article>
+      <article class="sp rise">
+        <div class="sw" style="background:linear-gradient(160deg,#9fb0c8,#5c739a 70%)" aria-hidden="true"></div>
+        <h3>Antique</h3><p class="it">anticato</p>
+        <p>Carteggiatura e lavaggio, insieme: il capo porta addosso gli anni che non ha ancora vissuto.</p>
+      </article>
+      <article class="sp rise">
+        <div class="sw" style="background:linear-gradient(150deg,#8a8f86,#5d6a78 60%,#6d6655)" aria-hidden="true"></div>
+        <h3>Dirty Wash</h3><p class="it">effetto sporco</p>
+        <p>Una velatura calda che si posa nelle pieghe, come la polvere di un lungo viaggio.</p>
+      </article>
+      <article class="sp rise">
+        <div class="sw" style="background:radial-gradient(ellipse at 50% 40%,#b9c5d8 0 18%,transparent 45%),#3f5680" aria-hidden="true"></div>
+        <h3>Hand Sanding</h3><p class="it">carteggiatura a mano</p>
+        <p>La mano segue la forma del corpo e accende la luce proprio dove l'uso consumerebbe il tessuto.</p>
+      </article>
+      <article class="sp rise">
+        <div class="sw" style="background:repeating-linear-gradient(90deg,#c8d2e0 0 2px,transparent 2px 9px),linear-gradient(#6f86a8,#4e6890)" aria-hidden="true"></div>
+        <h3>New Vintage Tatter</h3><p class="it">vintage sfilacciato</p>
+        <p>Bordi sfrangiati e piccole ferite: un capo nuovo con il carattere di chi ha vissuto.</p>
+      </article>
+      <article class="sp rise">
+        <div class="sw" style="background:linear-gradient(160deg,#25324a,#141c2b)" aria-hidden="true"></div>
+        <h3>Rinse Wash</h3><p class="it">risciacquato</p>
+        <p>Un solo passaggio d'acqua: il colore resta pieno e profondo, e le cuciture si fanno notare.</p>
+      </article>
+      <article class="sp rise">
+        <div class="sw" style="background:linear-gradient(160deg,#a7b8cf,#7489aa)" aria-hidden="true"></div>
+        <h3>Sandwash</h3><p class="it">lavaggio con abrasivo fine</p>
+        <p>Un abrasivo sottile nel bagno di lavaggio: la superficie si schiarisce e la mano diventa morbida.</p>
+      </article>
+      <article class="sp rise">
+        <div class="sw" style="background:radial-gradient(circle at 25% 35%,#9db0cc 0 8%,transparent 20%),radial-gradient(circle at 70% 70%,#9db0cc 0 7%,transparent 18%),#3d5a8c" aria-hidden="true"></div>
+        <h3>Stonewash</h3><p class="it">lavaggio con pietre</p>
+        <p>Le pietre pomice girano insieme ai capi: dove sfiorano il tessuto, il colore si apre.</p>
+      </article>
+      <article class="sp rise">
+        <div class="sw" style="background:linear-gradient(160deg,#9a9a7c,#6f7a6a)" aria-hidden="true"></div>
+        <h3>Tinted</h3><p class="it">velato</p>
+        <p>Una leggera tinta beige o caffè sopra il lavaggio, per un'aria vissuta e calda.</p>
+      </article>
+      <article class="sp rise">
+        <div class="sw" style="background:linear-gradient(90deg,#1c2740,#4b6390 50%,#8a8a74)" aria-hidden="true"></div>
+        <h3>Vintage</h3><p class="it">vintage</p>
+        <p>Il nome che raccoglie ogni stile d'altri tempi, dal blu quasi nero ai toni velati.</p>
+      </article>
+      <article class="sp rise">
+        <div class="sw" style="background:repeating-linear-gradient(200deg,transparent 0 14px,rgba(220,228,240,.75) 14px 16px,transparent 16px 30px),#2f4a7c" aria-hidden="true"></div>
+        <h3>Whisker Wash</h3><p class="it">baffature</p>
+        <p>Linee chiare sotto le tasche, come pieghe disegnate dal tempo. <a href="blog/baffi-del-jeans.html">Leggi la puntata</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
 .who .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,6vw,88px);align-items:center}
 .who .pic{position:relative}
 .who .pic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px}
