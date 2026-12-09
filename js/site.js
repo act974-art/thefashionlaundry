@@ -75,7 +75,11 @@
           (ph.length > 1 ? '<div class="th">' + ph.map((p, i) => '<button type="button" aria-label="Foto ' + (i + 1) + '"' + (i ? '' : ' aria-current="true"') + ' data-src="' + p + '"><img src="' + p + '" alt=""></button>').join('') + '</div>' : '') + '</div>'
         : '<div class="sw anim" style="' + sw + '" aria-hidden="true"></div>';
       pan.innerHTML = top +
-        '<div class="txt"><h3>' + b.dataset.name + '</h3><p class="it">' + b.dataset.it + '</p><p>' + b.dataset.txt + '</p>' +
+        '<div class="txt"><h3>' + b.dataset.name + '</h3><p class="it">' + b.dataset.it + '</p>' +
+        (b.dataset.come
+          ? '<dl class="def"><dt>Come si fa</dt><dd>' + b.dataset.come + '</dd><dt>Effetto</dt><dd>' + b.dataset.eff + '</dd></dl>' +
+            '<ul class="tags">' + b.dataset.tipo.split('|').map(x => '<li>' + x + '</li>').join('') + '</ul>'
+          : '<p>' + b.dataset.txt + '</p>') +
         (b.dataset.link ? '<a class="btn y" href="' + b.dataset.link + '">Guarda la puntata &rarr;</a> ' : '') +
         '<a class="btn o" href="contatti.html">Richiedi questo effetto</a></div>';
       pan.querySelectorAll('.th button').forEach(t => t.addEventListener('click', () => {
