@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contatti – The Fashion Laundry</title>
+<meta name="claude:search" content="Pagina Contatti di The Fashion Laundry: indirizzo, email, Instagram e TikTok, modulo che prepara l&#x27;email.">
+<meta name="description" content="Scrivete a T.A.C. S.r.l. – The Fashion Laundry, Via Colle 105, Somma Vesuviana (NA).">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,700;112,800;125,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/logo-256.png" alt="Logo T.A.C. S.r.l., lavanderia e tintoria industriale" width="44" height="44"><span><b>The Fashion Laundry</b><small>un marchio di T.A.C. S.r.l.</small></span></a>
+    <button class="burger" type="button" aria-label="Apri il menu" aria-expanded="false"><span></span></button>
+    <nav class="links" aria-label="Menu">
+      <a href="processo.html">Il processo</a>
+      <a href="trattamenti.html">Trattamenti</a>
+      <a href="azienda.html">Chi siamo</a>
+      <a href="blog/index.html">Capire il capo</a>
+      <a class="cta" href="contatti.html" aria-current="page">Contattaci</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="vhero short">
+  <img class="bgimg" src="img/macchine.jpg" alt="">
+  <div class="in">
+    <p class="kick rv">Contatti</p>
+    <h1 class="rv d1">Parliamo dei<span>vostri capi</span></h1>
+    <p class="lead rv d2">Tipo di capo, quantità ed effetto: bastano tre righe per cominciare.</p>
+    
+  </div>
+  
+</section>
+<section class="band contact">
+  <div class="wrap">
+    <div class="rv">
+      <div class="info"><b>Dove siamo</b><span>Via Colle 105, 80049 Somma Vesuviana (Napoli)</span></div>
+      <div class="info"><b>Email</b><a href="mailto:tacsrl.amministrazione@outlook.it">tacsrl.amministrazione@outlook.it</a></div>
+      <div class="info"><b>Seguiteci</b>
+        <div class="social">
+          <a href="https://www.instagram.com/tac_thefashionlaundry" target="_blank" rel="noopener">Instagram <span>@tac_thefashionlaundry</span></a>
+          <a href="https://www.tiktok.com/@lavanderia_industriale" target="_blank" rel="noopener">TikTok <span>@lavanderia_industriale</span></a>
+        </div>
+      </div>
+    </div>
+    <form id="form" novalidate class="rv d1">
+      <div class="row">
+        <label for="f-nome">Nome *<input id="f-nome" name="nome" autocomplete="name" required></label>
+        <label for="f-azienda">Azienda<input id="f-azienda" name="azienda" autocomplete="organization"></label>
+      </div>
+      <label for="f-email">Email *<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+      <label for="f-msg">Messaggio *<textarea id="f-msg" name="messaggio" required placeholder="Es. 300 pantaloni denim, tintura nero e lavaggio Stonewash"></textarea></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="send" type="submit">Prepara l'email &rarr;</button>
+      <p class="note">Il pulsante apre il vostro programma di posta con il messaggio già scritto: basta premere Invia.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="firm"><img src="img/logo-256.png" alt="" width="60" height="60"><span><b>T.A.C. S.r.l.</b> – Lavanderia e tintoria industriale<br>The Fashion Laundry · Via Colle 105, 80049 Somma Vesuviana (Napoli), Italia · P. IVA 08637351217</span></span>
+    <span class="soc"><a href="https://www.instagram.com/tac_thefashionlaundry" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@lavanderia_industriale" target="_blank" rel="noopener">TikTok</a><span>© 2026 T.A.C. S.r.l.</span></span>
+  </div>
+</footer>
+
+<button class="music" id="music" data-preset="lounge" data-src="audio/sottofondo.mp3" data-volume=".2" type="button" aria-pressed="false" aria-label="Attiva la musica di sottofondo">
+  <svg class="note" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 18.5a2.5 2.5 0 1 1-2.5-2.5c.53 0 1.03.17 1.43.45V5.6l11-2.1v12.9a2.5 2.5 0 1 1-2.5-2.5c.53 0 1.03.17 1.43.45V7.2L9.93 8.8V18.5z"/></svg>
+  <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+  <span id="music-label">Musica</span>
+</button>
+
+<script src="js/site.js"></script>
+<script src="js/music.js"></script>
+</body>
+</html>

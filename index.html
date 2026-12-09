@@ -3,502 +3,89 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Fashion Laundry</title>
-<meta name="claude:search" content="Sito web di T.A.C. S.r.l. – The Fashion Laundry, tintoria e lavanderia industriale per la moda a Somma Vesuviana. Presenta l'azienda, le lavorazioni (tintura in capo, lavaggi ed effetti, laser, ozono, enzimi) con icone animate, per chi lavora, una galleria di foto, il blog Capire il capo e un modulo di contatto. Stile deciso in blu notte e oro champagne, con l'oblò di una lavatrice che gira, trama denim sugli sfondi, un nastro scorrevole e animazioni.">
-<meta name="description" content="T.A.C. S.r.l. – The Fashion Laundry, dal 1981: tintura in capo, lavaggi ed effetti per brand e confezionisti. Laser, ozono ed enzimi. Somma Vesuviana (NA).">
+<title>The Fashion Laundry – T.A.C. S.r.l.</title>
+<meta name="claude:search" content="Home del sito di T.A.C. S.r.l. – The Fashion Laundry: video del reparto a tutto schermo, numeri dell&#x27;azienda, riquadri verso Il processo, Trattamenti speciali e Capire il capo, invito a scrivere. Blu notte e oro champagne.">
+<meta name="description" content="T.A.C. S.r.l. – The Fashion Laundry, dal 1981: tintura in capo, lavaggi ed effetti per brand e confezionisti. Somma Vesuviana (NA).">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,700;112,800;125,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-/* VOICE occasion, deciso: un'azienda che lavora per la moda, foto vere e movimento
-   IDEA l'oblò di una lavatrice industriale: tamburo che gira, acqua che ondeggia, colori del logo
-   PICTURE in alto un grande oblò d'acciaio con la foto del reparto che ruota e un'onda di tinta che sale
-   COLOUR blu notte #10202f del logo, giallo #d2b27a del logo come accento, indaco denim #1f3566, bianco
-   TYPE Archivo largo 800-900 per i titoli + Inter per il testo
-   LAYOUT laptop: titolo a sinistra, oblò a destra sopra un nastro scorrevole; telefono: titolo, oblò, pulsante */
-:root{color-scheme:light;--bg:#ffffff;--ink:#0f1a26;--soft:#4a5565;--night:#10202f;--night-2:#182c40;--sun:#d2b27a;--sun-ink:#10202f;--denim:#1f3566;--paper:#f3f4f1;--line:#dde2e8;
---twill:repeating-linear-gradient(135deg,rgba(255,255,255,.045) 0 1px,transparent 1px 4px),repeating-linear-gradient(45deg,rgba(0,0,0,.14) 0 1px,transparent 1px 7px);
---twill-gold:repeating-linear-gradient(135deg,rgba(255,255,255,.16) 0 1px,transparent 1px 4px),repeating-linear-gradient(45deg,rgba(16,32,47,.07) 0 1px,transparent 1px 7px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0b1520;--ink:#eef1f5;--soft:#a9b3c2;--denim:#2b4a86;--paper:#122030;--line:#24364a}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#0b1520;--ink:#eef1f5;--soft:#a9b3c2;--denim:#2b4a86;--paper:#122030;--line:#24364a}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Archivo,"Arial Narrow",Arial,sans-serif;font-stretch:112%;font-weight:800;line-height:1.04;letter-spacing:-.02em;text-wrap:balance;margin:0}
-h2{font-size:clamp(34px,4.6vw,56px)}
-p{margin:0 0 1em;max-width:62ch}
-img{max-width:100%;display:block}
-a{color:inherit}
-.band{padding-block:clamp(48px,7vw,110px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin-inline:auto}
-:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-@supports (animation-timeline:view()){.rise{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}
-@keyframes rise{from{transform:translateY(28px)}to{transform:none}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-</style>
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
-<style>
-.nav{position:sticky;top:0;z-index:5;background:var(--twill),var(--night);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.08)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;padding:10px max(5vw,16px)}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand img{width:44px;height:44px;flex:none;border-radius:50%;box-shadow:0 0 0 2px rgba(210,178,122,.55)}
-.brand b{display:block;font-family:Archivo,sans-serif;font-stretch:112%;font-weight:800;font-size:19px;line-height:1.1}
-.brand small{display:block;font-size:12.5px;color:#b9c4d3;line-height:1.2}
-.links{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px;font-weight:500;align-items:center}
-.links a{text-decoration:none;padding:10px 0;position:relative}
-.links a:not(.cta)::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:var(--sun);transform:scaleX(0);transform-origin:left;transition:transform .25s}
-.links a:not(.cta):hover::after{transform:scaleX(1)}
-.links .cta{background:var(--sun);color:var(--sun-ink);padding:10px 18px;border-radius:999px;font-weight:700}
-.links .cta:hover{background:#e8d3a8}
-@media(max-width:700px){.links a:not(.cta){display:none}.brand b{font-size:16px}.brand img{width:38px;height:38px}.links .cta{padding:9px 14px;font-size:14px}}
-</style>
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="img/logo-256.png" alt="Logo T.A.C. S.r.l., lavanderia e tintoria industriale" width="44" height="44"><span><b>The Fashion Laundry</b><small>un marchio di T.A.C. S.r.l.</small></span></a>
+    <a class="brand" href="index.html"><img src="img/logo-256.png" alt="Logo T.A.C. S.r.l., lavanderia e tintoria industriale" width="44" height="44"><span><b>The Fashion Laundry</b><small>un marchio di T.A.C. S.r.l.</small></span></a>
+    <button class="burger" type="button" aria-label="Apri il menu" aria-expanded="false"><span></span></button>
     <nav class="links" aria-label="Menu">
-      <a href="#chi-siamo">Chi siamo</a>
-      <a href="#lavorazioni">Lavorazioni</a>
-      <a href="#lavori">I nostri lavori</a>
-      <a href="#blog">Blog</a>
-      <a class="cta" href="#contatti">Contattaci</a>
+      <a href="processo.html">Il processo</a>
+      <a href="trattamenti.html">Trattamenti</a>
+      <a href="azienda.html">Chi siamo</a>
+      <a href="blog/index.html">Capire il capo</a>
+      <a class="cta" href="contatti.html">Contattaci</a>
     </nav>
   </div>
 </header>
 
-<style>
-.hero{background:var(--twill),var(--night);color:#fff;position:relative;overflow:hidden;padding:clamp(40px,6vw,88px) max(5vw,16px) clamp(64px,8vw,120px)}
-.hero::before{content:"";position:absolute;width:70vmax;height:70vmax;right:-25vmax;top:-30vmax;border-radius:50%;background:radial-gradient(closest-side,rgba(43,74,134,.55),transparent);pointer-events:none}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center}
-.where{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:#c9d3e0;margin-bottom:22px}
-.where::before{content:"";width:28px;border-top:2px dashed var(--sun)}
-.hero h1{font-size:clamp(48px,7.4vw,104px);font-weight:900;font-stretch:125%;line-height:.95}
-.hero h1 span{display:block;color:var(--sun)}
-.hero .lead{font-size:clamp(18px,1.7vw,21px);color:#dbe3ee;margin:26px 0 30px;max-width:34em}
-.acts{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s,background .2s}
-.btn.y{background:var(--sun);color:var(--sun-ink)}
-.btn.y:hover{transform:translateY(-2px);background:#e8d3a8}
-.btn.o{border:2px solid rgba(255,255,255,.5);color:#fff}
-.btn.o:hover{border-color:var(--sun);color:var(--sun)}
-.port{position:relative;width:min(100%,520px);aspect-ratio:1;margin-inline:auto}
-.port svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.drum{transform-origin:260px 260px;animation:spin 48s linear infinite}
-.wave1{animation:slosh 6s ease-in-out infinite}
-.wave2{animation:slosh 8s ease-in-out infinite reverse}
-.glint{animation:glint 7s ease-in-out infinite}
-.bubble{animation:bub 5s ease-in infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes slosh{0%,100%{transform:translateX(-60px)}50%{transform:translateX(0)}}
-@keyframes glint{0%,100%{opacity:.35}50%{opacity:.75}}
-@keyframes bub{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(-190px);opacity:0}}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.port{width:min(86%,420px);order:2}.hero .acts{order:3}}
-</style>
-<section class="hero" id="top">
-  <div class="wrap">
-    <div>
-      <p class="where">Somma Vesuviana (NA) · dal 1981 · dal capo finito al capo unico</p>
-      <h1>The Fashion<span>Laundry</span></h1>
-      <p class="lead">Dove il tessuto incontra l'acqua, il colore e il tempo. Tintoria e lavanderia industriale per la moda, T.A.C. S.r.l.</p>
-      <div class="acts">
-        <a class="btn y" href="#contatti">Contattaci &rarr;</a>
-        <a class="btn o" href="#lavorazioni">Le lavorazioni</a>
-      </div>
-    </div>
-    <div class="port" aria-hidden="true">
-      <svg viewBox="0 0 520 520">
-        <defs>
-          <clipPath id="glass"><circle cx="260" cy="260" r="178"/></clipPath>
-          <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9eef4"/><stop offset=".45" stop-color="#9aa7b6"/><stop offset=".55" stop-color="#c7d0da"/><stop offset="1" stop-color="#5d6b7b"/></linearGradient>
-          <linearGradient id="dye" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b4a86" stop-opacity=".75"/><stop offset="1" stop-color="#10202f" stop-opacity=".95"/></linearGradient>
-          <radialGradient id="shine" cx=".32" cy=".28" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/></radialGradient>
-        </defs>
-        <circle cx="270" cy="275" r="250" fill="#06101a" opacity=".55"/>
-        <circle cx="260" cy="260" r="250" fill="url(#steel)"/>
-        <circle cx="260" cy="260" r="226" fill="#1b2c3f"/>
-        <circle cx="260" cy="260" r="214" fill="url(#steel)"/>
-        <g fill="#3c4a5a">
-          <circle cx="260" cy="30" r="7"/><circle cx="260" cy="490" r="7"/><circle cx="30" cy="260" r="7"/><circle cx="490" cy="260" r="7"/>
-          <circle cx="97" cy="97" r="7"/><circle cx="423" cy="97" r="7"/><circle cx="97" cy="423" r="7"/><circle cx="423" cy="423" r="7"/>
-        </g>
-        <circle cx="260" cy="260" r="190" fill="#0d1824"/>
-        <g clip-path="url(#glass)">
-          <g class="drum"><image href="img/reparto.jpg" x="40" y="40" width="440" height="440" preserveAspectRatio="xMidYMid slice"/>
-            <g fill="none" stroke="rgba(255,255,255,.12)" stroke-width="3"><circle cx="260" cy="260" r="120"/><circle cx="260" cy="260" r="60"/></g>
-          </g>
-          <g class="wave2"><path d="M-40 330 Q 40 300 120 330 T 280 330 T 440 330 T 600 330 V 520 H -40 Z" fill="#d2b27a" opacity=".22"/></g>
-          <g class="wave1"><path d="M-40 350 Q 40 318 120 350 T 280 350 T 440 350 T 600 350 V 520 H -40 Z" fill="url(#dye)"/></g>
-          <g fill="#fff" opacity=".8">
-            <circle class="bubble" cx="200" cy="430" r="6"/><circle class="bubble" cx="300" cy="440" r="4" style="animation-delay:1.6s"/><circle class="bubble" cx="250" cy="450" r="5" style="animation-delay:3.1s"/><circle class="bubble" cx="340" cy="420" r="3" style="animation-delay:.8s"/>
-          </g>
-          <circle cx="260" cy="260" r="178" fill="url(#shine)" class="glint"/>
-        </g>
-        <circle cx="260" cy="260" r="178" fill="none" stroke="#0a131d" stroke-width="10"/>
-        <rect x="466" y="215" width="40" height="90" rx="12" fill="url(#steel)"/>
-      </svg>
-    </div>
+<main>
+<section class="vhero">
+  <video data-l="video/bg/hero_l.mp4" data-p="video/bg/hero_p.mp4" poster="video/bg/hero_l.jpg" muted playsinline loop autoplay preload="auto" aria-hidden="true"></video>
+  <div class="in">
+    <p class="kick rv">Somma Vesuviana · dal 1981</p>
+    <h1 class="rv d1">The Fashion<span>Laundry</span></h1>
+    <p class="lead rv d2">Tintoria e lavanderia industriale per la moda. Diamo colore, effetto e mano ai capi finiti.</p>
+    <div class="acts rv d3"><a class="btn y" href="processo.html">Il nostro processo &rarr;</a><a class="btn o" href="contatti.html">Contattaci</a></div>
   </div>
+  <span class="scroll-cue" aria-hidden="true"></span>
 </section>
-
-<style>
-.ribbon{background:var(--twill-gold),var(--sun);color:var(--sun-ink);overflow:hidden;white-space:nowrap;border-block:3px solid var(--night)}
-.ribbon .run{display:inline-flex;gap:0;animation:run 32s linear infinite;padding:14px 0}
-.ribbon span{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:800;font-size:clamp(18px,2vw,24px);display:inline-flex;align-items:center}
-.ribbon span::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--night);margin:0 28px}
-@keyframes run{to{transform:translateX(-50%)}}
-</style>
 <div class="ribbon" aria-hidden="true"><div class="run">
   <span>Tintura in capo</span><span>Lavaggi ed effetti</span><span>Laser</span><span>Ozono</span><span>Enzimi</span><span>Conto terzi</span><span>Campionari e produzioni</span>
   <span>Tintura in capo</span><span>Lavaggi ed effetti</span><span>Laser</span><span>Ozono</span><span>Enzimi</span><span>Conto terzi</span><span>Campionari e produzioni</span>
 </div></div>
-
-<style>
-.about .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,88px);align-items:center}
-.about h2{margin-bottom:24px}
-.about .lead{font-size:clamp(19px,1.9vw,23px);line-height:1.5}
-.ph{margin:0}
-.ph .fr{position:relative}
-.ph .fr::before{content:"";position:absolute;inset:22px -22px -22px 22px;background:var(--twill-gold),var(--sun);z-index:0;transition:transform .4s}
-.ph:hover .fr::before{transform:translate(-8px,-8px)}
-.ph img{position:relative;z-index:1;width:100%;aspect-ratio:1/1;object-fit:cover;filter:grayscale(1) contrast(1.05)}
-.ph figcaption{font-size:14px;color:var(--soft);margin-top:36px}
-.facts{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding:0;list-style:none}
-.facts li{background:var(--night);color:#fff;border-radius:999px;padding:10px 18px;font-weight:600;font-size:15px;border:1px solid rgba(210,178,122,.35)}
-.facts li span{color:var(--sun);font-weight:500}
-@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}.ph{margin-right:22px}}
-</style>
-<section class="band about" id="chi-siamo">
+<section class="band dark">
   <div class="wrap">
-    <div class="rise">
-      <h2>Chi siamo</h2>
-      <p class="lead">Ogni capo arriva da noi già cucito, ma non ancora compiuto. In T.A.C. S.r.l., tintoria e lavanderia industriale per conto terzi, gli diamo il colore, il carattere e l'aria vissuta che lo rendono pronto per il negozio.</p>
-      <p>Ogni sfumatura nasce da una ricetta scritta e custodita, perché un tono, una volta trovato, possa tornare identico, lotto dopo lotto, stagione dopo stagione.</p>
-      <p>Era il 1981 quando il primo capo entrò nelle nostre lavatrici. Oggi siamo alla terza generazione: il mestiere è passato di mano in mano, e con lui l'occhio che riconosce una sfumatura sbagliata prima ancora che si asciughi. Ogni giorno più di cinquemila capi attraversano il reparto, e ciascuno ne esce cambiato, nel tempo promesso.</p>
-      <ul class="facts">
-        <li>Dal 1981 <span>· tre generazioni</span></li>
-        <li>Oltre 5.000 capi <span>· ogni giorno</span></li>
-        <li>Conto terzi <span>· brand e confezionisti</span></li>
-        <li>Capi finiti <span>· tinti, lavati, rifiniti</span></li>
-        <li>Ricette custodite <span>· il colore che ritorna</span></li>
-      </ul>
-    </div>
-    <figure class="ph rise">
-      <div class="fr"><img src="img/vasche.jpg" alt="Carrelli in acciaio pieni di capi davanti alle macchine del reparto"></div>
-      <figcaption>Il reparto, nel silenzio tra un carico e l'altro.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<style>
-.work{background:var(--twill),var(--night);color:#fff;position:relative;overflow:hidden}
-.work h2{color:#fff}
-.work .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 48px;margin-bottom:clamp(28px,4vw,48px)}
-.work .intro{color:#c9d3e0;font-size:clamp(17px,1.6vw,20px);margin:0;max-width:34em}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px}
-.card{background:var(--night-2);border-radius:18px;padding:22px 22px 24px;position:relative;overflow:hidden;transition:transform .3s,background .3s}
-.card::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--sun);transform:scaleX(.25);transform-origin:left;transition:transform .35s}
-.card:hover{transform:translateY(-6px);background:#1f3650}
-.card:hover::before{transform:scaleX(1)}
-.card svg{width:76px;height:76px;display:block;margin-bottom:16px}
-.card h3{font-size:22px;color:#fff;margin-bottom:8px}
-.card p{margin:0;color:#c9d3e0;font-size:15.5px;line-height:1.55}
-.ic-drop{animation:drop 2.6s ease-in infinite}
-.ic-ring{animation:ring 2.6s ease-out infinite;transform-origin:38px 60px}
-.ic-sand{animation:sand 2.2s ease-in-out infinite;transform-origin:center}
-.ic-beam{animation:beam 2.4s ease-in-out infinite}
-.ic-o3 circle{animation:bub 3s ease-in infinite}
-.ic-blob{animation:blob 4s ease-in-out infinite;transform-origin:38px 38px}
-@keyframes drop{0%{transform:translateY(-20px);opacity:0}25%{opacity:1}60%,100%{transform:translateY(18px);opacity:0}}
-@keyframes ring{0%,55%{transform:scale(.2);opacity:0}65%{opacity:1}100%{transform:scale(1.3);opacity:0}}
-@keyframes sand{0%,100%{transform:translateX(-6px)}50%{transform:translateX(6px)}}
-@keyframes beam{0%,100%{transform:translateX(-18px)}50%{transform:translateX(18px)}}
-@keyframes blob{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.12) rotate(18deg)}}
-.strip{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
-.strip img{width:100%;height:100%;min-height:220px;object-fit:cover;border-radius:18px;transition:transform .5s}
-.strip figure{margin:0;overflow:hidden;border-radius:18px}
-.strip figure:hover img{transform:scale(1.06)}
-@media(max-width:700px){.strip{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.strip figure:first-child{grid-column:1/-1}}
-</style>
-<section class="band work" id="lavorazioni">
-  <div class="wrap">
-    <div class="top rise">
-      <h2>Le nostre lavorazioni</h2>
-      <p class="intro">Dal primo bagno di colore all'ultimo segno del tempo, ogni partita segue la voce del cliente e la mano di chi la lavora.</p>
-    </div>
-    <div class="cards">
-      <article class="card rise">
-        <svg viewBox="0 0 76 76" aria-hidden="true"><ellipse cx="38" cy="62" rx="30" ry="7" fill="#2b4a86"/><ellipse class="ic-ring" cx="38" cy="60" rx="18" ry="4" fill="none" stroke="#d2b27a" stroke-width="2"/><path class="ic-drop" d="M38 14 C30 26 26 32 26 38 a12 12 0 0 0 24 0 C50 32 46 26 38 14Z" fill="#d2b27a"/></svg>
-        <h3>Tintura in capo</h3>
-        <p>Il capo finito si immerge nel colore scelto dal cliente e ne riemerge con la tinta esatta del suo codice, fibra dopo fibra.</p>
-      </article>
-      <article class="card rise">
-        <svg viewBox="0 0 76 76" aria-hidden="true"><rect x="8" y="10" width="60" height="58" rx="10" fill="#2b4a86"/><g stroke="#c9d6ea" stroke-width="3" stroke-linecap="round" fill="none"><path d="M22 30 Q38 38 54 30"/><path d="M24 40 Q38 47 52 40"/><path d="M27 50 Q38 55 49 50"/></g><rect class="ic-sand" x="26" y="18" width="24" height="9" rx="3" fill="#d2b27a"/></svg>
-        <h3>Lavaggi ed effetti</h3>
-        <p>Carteggiatura, baffi, spruzzo e lavaggi su misura: piccoli gesti che scrivono sul tessuto una storia che non ha ancora vissuto.</p>
-      </article>
-      <article class="card rise">
-        <svg viewBox="0 0 76 76" aria-hidden="true"><rect x="8" y="54" width="60" height="14" rx="4" fill="#2b4a86"/><g class="ic-beam"><rect x="30" y="8" width="16" height="12" rx="3" fill="#c9d6ea"/><path d="M38 20 L38 54" stroke="#d2b27a" stroke-width="3"/><circle cx="38" cy="55" r="5" fill="#f3e6c8"/></g></svg>
-        <h3>Laser</h3>
-        <p>La luce disegna sul tessuto effetti e motivi precisi, senza mai toccarlo.</p>
-      </article>
-      <article class="card rise">
-        <svg viewBox="0 0 76 76" aria-hidden="true"><path d="M10 50 Q24 42 38 50 T66 50 V68 H10Z" fill="#2b4a86"/><g class="ic-o3" fill="none" stroke="#d2b27a" stroke-width="2.5"><circle cx="28" cy="52" r="6"/><circle cx="44" cy="56" r="4" style="animation-delay:1s"/><circle cx="52" cy="50" r="7" style="animation-delay:2s"/></g></svg>
-        <h3>Ozono</h3>
-        <p>Schiariture e finissaggi in cui il colore si apre e si fa più leggero.</p>
-      </article>
-      <article class="card rise">
-        <svg viewBox="0 0 76 76" aria-hidden="true"><path class="ic-blob" d="M38 12 C52 12 64 22 62 38 C60 54 50 64 36 62 C22 60 12 50 14 36 C16 22 26 12 38 12Z" fill="#2b4a86"/><g fill="#d2b27a"><circle cx="30" cy="32" r="5"/><circle cx="46" cy="40" r="4"/><circle cx="36" cy="48" r="3"/></g></svg>
-        <h3>Enzimi</h3>
-        <p>Una mano morbida e un aspetto vissuto, come quello di un capo amato a lungo.</p>
-      </article>
-    </div>
-    <div class="strip">
-      <figure><img src="img/beige.jpg" alt="Pantalone beige con nastro adesivo e segni a pennarello che indicano dove fare l'effetto" loading="lazy"></figure>
-      <figure><img src="img/forbici.jpg" alt="Tasca di un jeans vista da vicino con un paio di forbicine" loading="lazy"></figure>
-      <figure><img src="img/consumato.jpg" alt="Jeans con effetto consumato e strappi" loading="lazy"></figure>
+    <div class="stats">
+      <div class="stat rv"><b data-to="1981" data-from="1950">1981</b><span>l'anno del primo capo</span></div>
+      <div class="stat rv d1"><b data-to="3">3</b><span>generazioni nel mestiere</span></div>
+      <div class="stat rv d2"><b data-to="5000" data-suf="+" data-group="1">5.000+</b><span>capi lavorati ogni giorno</span></div>
+      <div class="stat rv d3"><b data-to="10">10</b><span>trattamenti speciali</span></div>
     </div>
   </div>
 </section>
 
-<style>
-.special{background:var(--paper)}
-.special .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 48px;margin-bottom:clamp(28px,4vw,48px)}
-.special .intro{color:var(--soft);font-size:clamp(17px,1.6vw,20px);margin:0;max-width:34em}
-.sps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:16px}
-.sp{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:14px 14px 20px;transition:transform .3s,box-shadow .3s}
-.sp:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(16,32,47,.12)}
-.sw{height:120px;border-radius:12px;margin-bottom:14px;position:relative;overflow:hidden}
-.sw::after{content:"";position:absolute;inset:0;background:var(--twill)}
-.sp h3{font-size:21px;color:var(--ink)}
-.sp .it{margin:2px 0 8px;font-size:14px;font-weight:600;color:var(--denim);text-transform:uppercase;letter-spacing:.04em}
-.sp p{margin:0;font-size:15.5px;line-height:1.55;color:var(--soft)}
-.sp a{color:var(--denim);font-weight:600}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .sp .it,:root:not([data-theme=light]) .sp a{color:var(--sun)}}
-:root[data-theme=dark] .sp .it,:root[data-theme=dark] .sp a{color:var(--sun)}
-</style>
-<section class="band special" id="trattamenti">
+<section class="band">
   <div class="wrap">
-    <div class="top rise">
-      <h2>Trattamenti speciali</h2>
-      <p class="intro">Quando un capo deve raccontare una storia precisa, entrano in scena i trattamenti speciali. Ogni effetto nasce sul campione e torna identico su tutta la partita.</p>
-    </div>
-    <div class="sps">
-      <article class="sp rise">
-        <div class="sw" style="background:radial-gradient(circle at 30% 30%,#e6ebf2 0 12%,transparent 26%),radial-gradient(circle at 70% 60%,#dfe5ee 0 10%,transparent 24%),radial-gradient(circle at 40% 80%,#d4dbe6 0 9%,transparent 22%),#7d8fb0" aria-hidden="true"></div>
-        <h3>Acid Wash</h3><p class="it">lavaggio marmorizzato</p>
-        <p>Schiariture improvvise e marmorizzate, come un ricordo degli anni Ottanta che torna in superficie.</p>
-      </article>
-      <article class="sp rise">
-        <div class="sw" style="background:linear-gradient(160deg,#9fb0c8,#5c739a 70%)" aria-hidden="true"></div>
-        <h3>Antique</h3><p class="it">anticato</p>
-        <p>Carteggiatura e lavaggio, insieme: il capo porta addosso gli anni che non ha ancora vissuto.</p>
-      </article>
-      <article class="sp rise">
-        <div class="sw" style="background:linear-gradient(150deg,#8a8f86,#5d6a78 60%,#6d6655)" aria-hidden="true"></div>
-        <h3>Dirty Wash</h3><p class="it">sporcato a mano</p>
-        <p>Lo sporco si posa a mano, zona per zona: nelle pieghe, lungo le cuciture, dove la vita lascerebbe il suo segno.</p>
-      </article>
-      <article class="sp rise">
-        <div class="sw" style="background:radial-gradient(ellipse at 50% 40%,#b9c5d8 0 18%,transparent 45%),#3f5680" aria-hidden="true"></div>
-        <h3>Hand Sanding</h3><p class="it">carteggiatura a mano</p>
-        <p>La mano segue la forma del corpo e accende la luce proprio dove l'uso consumerebbe il tessuto.</p>
-      </article>
-      <article class="sp rise">
-        <div class="sw" style="background:repeating-linear-gradient(90deg,#c8d2e0 0 2px,transparent 2px 9px),linear-gradient(#6f86a8,#4e6890)" aria-hidden="true"></div>
-        <h3>New Vintage Tatter</h3><p class="it">effetto usato</p>
-        <p>Un capo nuovo che sembra aver già vissuto: bordi sfrangiati, micro-strappi e abrasioni pensati uno per uno, perché il tempo si legga prima ancora di essere passato.</p>
-      </article>
-      <article class="sp rise">
-        <div class="sw" style="background:linear-gradient(160deg,#25324a,#141c2b)" aria-hidden="true"></div>
-        <h3>Rinse Wash</h3><p class="it">risciacquato</p>
-        <p>Un solo passaggio d'acqua: il colore resta pieno e profondo, e le cuciture si fanno notare.</p>
-      </article>
-      <article class="sp rise">
-        <div class="sw" style="background:linear-gradient(160deg,#a7b8cf,#7489aa)" aria-hidden="true"></div>
-        <h3>Sandwash</h3><p class="it">lavaggio con abrasivo fine</p>
-        <p>Un abrasivo sottile nel bagno di lavaggio: la superficie si schiarisce e la mano diventa morbida.</p>
-      </article>
-      <article class="sp rise">
-        <div class="sw" style="background:radial-gradient(circle at 25% 35%,#9db0cc 0 8%,transparent 20%),radial-gradient(circle at 70% 70%,#9db0cc 0 7%,transparent 18%),#3d5a8c" aria-hidden="true"></div>
-        <h3>Stonewash</h3><p class="it">lavaggio con pietre</p>
-        <p>Le pietre pomice girano insieme ai capi: dove sfiorano il tessuto, il colore si apre.</p>
-      </article>
-      <article class="sp rise">
-        <div class="sw" style="background:linear-gradient(160deg,#9a9a7c,#6f7a6a)" aria-hidden="true"></div>
-        <h3>Tinted</h3><p class="it">sporcato in macchina</p>
-        <p>Una tinta leggera, beige o caffè, data in macchina su tutto il capo: un'aria vissuta e calda, uguale dalla prima all'ultima fibra.</p>
-      </article>
-      <article class="sp rise">
-        <div class="sw" style="background:repeating-linear-gradient(200deg,transparent 0 14px,rgba(220,228,240,.75) 14px 16px,transparent 16px 30px),#2f4a7c" aria-hidden="true"></div>
-        <h3>Whisker Wash</h3><p class="it">baffature</p>
-        <p>Linee chiare sotto le tasche, come pieghe disegnate dal tempo. <a href="blog/baffi-del-jeans.html">Leggi la puntata</a></p>
-      </article>
+    <p class="kick rv">Scopri</p>
+    <h2 class="rv d1" style="margin-bottom:clamp(24px,4vw,44px)">Come lavoriamo</h2>
+    <div class="tiles">
+      <a class="tile rv" href="processo.html"><video data-l="video/bg/l_rosso.mp4" data-p="video/bg/p_rosso.mp4" poster="video/bg/l_rosso.jpg" muted playsinline loop autoplay preload="none" aria-hidden="true"></video><div><small>Il processo</small><h3>Dal capo finito al capo unico</h3><span class="go">Scopri le fasi &rarr;</span></div></a>
+      <a class="tile rv d1" href="trattamenti.html"><img src="img/consumato.jpg" alt="Jeans con effetto consumato e strappi" loading="lazy"><div><small>Trattamenti speciali</small><h3>Dieci effetti, su misura</h3><span class="go">Scegli un effetto &rarr;</span></div></a>
+      <a class="tile rv d2" href="blog/index.html"><img src="img/passante.jpg" alt="Passante della cintura di un jeans lavato" loading="lazy"><div><small>Capire il capo</small><h3>Una puntata ogni giovedì</h3><span class="go">Guarda i video &rarr;</span></div></a>
     </div>
   </div>
 </section>
 
-<style>
-.who .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,6vw,88px);align-items:center}
-.who .pic{position:relative}
-.who .pic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px}
-.who .pic::after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:var(--sun);right:-18px;bottom:-18px;z-index:-1}
-.who .lead{font-size:clamp(19px,1.9vw,23px);line-height:1.5;margin-top:24px}
-.flow{list-style:none;padding:0;margin:28px 0 0;position:relative}
-.flow::before{content:"";position:absolute;left:23px;top:24px;bottom:24px;border-left:3px dashed var(--sun)}
-.flow li{position:relative;display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;align-items:center;padding:8px 0}
-.flow i{width:48px;height:48px;border-radius:50%;background:var(--night);display:grid;place-items:center;position:relative;z-index:1}
-.flow i svg{width:24px;height:24px}
-.flow span{font-size:17px}
-@media(max-width:820px){.who .wrap{grid-template-columns:minmax(0,1fr)}.who .pic{order:2;margin-right:18px}.who .pic img{aspect-ratio:4/3}}
-</style>
-<section class="band who" id="clienti">
-  <div class="wrap">
-    <div class="pic rise"><img src="img/cornice.jpg" alt="Jeans grigio con effetto delavé e schizzi di colore, appoggiato dentro una cornice di legno"></div>
-    <div class="rise">
-      <h2>Per chi lavoriamo</h2>
-      <p class="lead">Lavoriamo accanto a brand di moda e confezionisti che cercano, per la tintura e il lavaggio, un partner su cui contare. Dalle produzioni di serie ai campionari che anticipano la stagione, ogni capo riceve la stessa attenzione. E dall'altra parte trovate sempre qualcuno che ascolta: perché dietro ogni consegna c'è una collezione che aspetta il suo negozio.</p>
-      <ul class="flow">
-        <li><i><svg viewBox="0 0 24 24" fill="none" stroke="#d2b27a" stroke-width="2"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></i><span>Ci affidate i capi, con il colore o l'effetto che avete immaginato.</span></li>
-        <li><i><svg viewBox="0 0 24 24" fill="none" stroke="#d2b27a" stroke-width="2"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M7 15h10"/></svg></i><span>Studiamo la ricetta e la lavorazione giusta, e la custodiamo per ritrovarla ogni volta.</span></li>
-        <li><i><svg viewBox="0 0 24 24" fill="#d2b27a"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg></i><span>Vi restituiamo capi nuovi e unici, nei tempi promessi.</span></li>
-      </ul>
+<section class="band dark">
+  <div class="wrap split">
+    <div class="rv">
+      <p class="kick">Il nostro mestiere</p>
+      <h2>Dove il tessuto incontra l'acqua, il colore e il tempo.</h2>
+      <p class="lead" style="margin-top:20px">Ogni colore nasce da una ricetta scritta e custodita: torna identico, lotto dopo lotto.</p>
+      <div class="acts"><a class="btn y" href="azienda.html">Chi siamo &rarr;</a></div>
     </div>
+    <div class="media rv d1"><video data-l="video/bg/l_scarico.mp4" data-p="video/bg/p_scarico.mp4" poster="video/bg/l_scarico.jpg" muted playsinline loop autoplay preload="none" aria-hidden="true"></video></div>
   </div>
 </section>
-
-<style>
-.gallery{background:var(--twill),var(--denim);color:#fff}
-.ghead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px}
-.gallery h2{color:#fff}
-.arrows{display:flex;gap:10px}
-.arrows button{width:52px;height:52px;border:0;border-radius:50%;background:var(--sun);color:var(--sun-ink);font-size:22px;font-weight:700;cursor:pointer;transition:transform .2s}
-.arrows button:hover{transform:scale(1.08)}
-.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-width:thin}
-.track figure{flex:0 0 clamp(250px,30vw,380px);margin:0;scroll-snap-align:start}
-.track .fr{overflow:hidden;border-radius:20px}
-.track img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .5s}
-.track figure:hover img{transform:scale(1.07)}
-.track figcaption{font-size:15px;color:#dbe3ee;margin-top:10px;display:flex;align-items:center;gap:10px}
-.track figcaption::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--sun);flex:none}
-</style>
-<section class="band gallery" id="lavori">
-  <div class="wrap">
-    <div class="ghead">
-      <h2>I nostri lavori</h2>
-      <div class="arrows"><button type="button" id="prev" aria-label="Foto precedente">&larr;</button><button type="button" id="next" aria-label="Foto successiva">&rarr;</button></div>
-    </div>
-    <div class="track" id="track" tabindex="0" aria-label="Galleria di foto">
-      <figure><div class="fr"><img src="img/cornice.jpg" alt="Jeans grigio delavé con schizzi di colore" loading="lazy"></div><figcaption>Un grigio che ricorda la pietra</figcaption></figure>
-      <figure><div class="fr"><img src="img/consumato.jpg" alt="Jeans con effetto consumato e strappi" loading="lazy"></div><figcaption>Il tempo, scritto sul denim</figcaption></figure>
-      <figure><div class="fr"><img src="img/lente.jpg" alt="Cucitura di un jeans vista con la lente" loading="lazy"></div><figcaption>La cucitura, sotto la lente</figcaption></figure>
-      <figure><div class="fr"><img src="img/beige.jpg" alt="Pantalone beige con indicazioni per l'effetto" loading="lazy"></div><figcaption>Il segno che guida la mano</figcaption></figure>
-      <figure><div class="fr"><img src="img/passante.jpg" alt="Passante della cintura di un jeans lavato" loading="lazy"></div><figcaption>Un dettaglio, dopo il bagno</figcaption></figure>
-      <figure><div class="fr"><img src="img/forbici.jpg" alt="Tasca di un jeans con forbicine" loading="lazy"></div><figcaption>L'ultima rifinitura, a mano</figcaption></figure>
-      <figure><div class="fr"><img src="img/macchine.jpg" alt="Lavatrici industriali blu in penombra" loading="lazy"></div><figcaption>Le macchine, in penombra</figcaption></figure>
-      <figure><div class="fr"><img src="img/vasche.jpg" alt="Carrelli pieni di capi davanti alle macchine" loading="lazy"></div><figcaption>Capi in attesa del loro colore</figcaption></figure>
-    </div>
+<section class="band gold cta-band">
+  <div class="wrap rv">
+    <h2>Avete capi che aspettano un colore?</h2>
+    <p class="lead">Diteci tipo di capo, quantità ed effetto: il resto lo costruiamo insieme.</p>
+    <div class="acts"><a class="btn n" href="contatti.html">Scriveteci &rarr;</a></div>
   </div>
 </section>
+</main>
 
-<style>
-.blog{background:var(--twill-gold),var(--sun);color:var(--sun-ink)}
-.blog .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px);align-items:center}
-.blog h2{margin-bottom:18px}
-.blog .lead{font-size:clamp(19px,1.9vw,22px);line-height:1.5}
-.blog .when{display:inline-flex;align-items:center;gap:10px;font-weight:700;background:var(--night);color:var(--sun);padding:10px 18px;border-radius:999px;font-size:15px}
-.post{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);text-decoration:none;background:var(--twill),var(--night);color:#fff;border-radius:24px;overflow:hidden;box-shadow:0 24px 50px -28px rgba(16,32,47,.7);transition:transform .3s}
-.post:hover{transform:translateY(-6px) rotate(-.4deg)}
-.post img{width:100%;height:100%;min-height:240px;object-fit:cover}
-.post div{padding:clamp(20px,2.6vw,32px)}
-.post small{display:inline-block;font-size:13px;font-weight:700;background:var(--sun);color:var(--sun-ink);border-radius:999px;padding:4px 12px;margin-bottom:12px}
-.post h3{font-size:clamp(22px,2.2vw,27px);margin-bottom:10px;color:#fff}
-.post p{margin:0 0 14px;font-size:16px;color:#c9d3e0}
-.post .go{font-weight:700;color:var(--sun)}
-@media(max-width:860px){.blog .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){.post{grid-template-columns:minmax(0,1fr)}.post img{min-height:0;aspect-ratio:16/9}}
-</style>
-<section class="band blog" id="blog">
-  <div class="wrap">
-    <div class="rise">
-      <h2>Capire il capo</h2>
-      <p class="lead">Dietro ogni sfumatura c'è un gesto, dietro ogni gesto una scelta. In questa rubrica apriamo le porte della lavanderia e raccontiamo, un dettaglio alla volta, come nasce l'aspetto di un capo.</p>
-      <p class="when">Una nuova puntata ogni giovedì</p>
-    </div>
-    <a class="post rise" href="blog/baffi-del-jeans.html">
-      <img src="img/consumato.jpg" alt="Jeans con effetto consumato e schiariture sul davanti" loading="lazy">
-      <div>
-        <small>Puntata 1 · con video</small>
-        <h3>I baffi del jeans: le pieghe che raccontano un capo</h3>
-        <p>Cosa sono quelle linee chiare sul davanti, perché si fanno e come nascono tra carta abrasiva, laser e acqua.</p>
-        <span class="go">Guarda e leggi &rarr;</span>
-      </div>
-    </a>
-  </div>
-</section>
-
-<style>
-.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px)}
-.contact h2{margin-bottom:24px}
-.info{border-left:5px solid var(--sun);padding:2px 0 2px 18px;margin-bottom:22px}
-.info b{display:block;font-size:15px;color:var(--soft);font-weight:500}
-.info a,.info>span{font-size:19px;font-weight:600;overflow-wrap:anywhere}
-.social{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
-.info .social a{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;text-decoration:none;font-size:15px;white-space:nowrap;background:var(--night);color:#fff;transition:transform .2s}
-.info .social a:hover{transform:translateY(-2px)}
-.info .social a span{font-weight:400;color:var(--sun);font-size:15px}
-form{display:grid;gap:14px;background:var(--paper);padding:clamp(22px,3vw,36px);border-radius:24px}
-.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
-label{display:grid;gap:6px;font-size:15px;font-weight:600}
-input,textarea{font:16px/1.4 Inter,system-ui,sans-serif;padding:13px 14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;width:100%}
-input:focus,textarea:focus{border-color:var(--denim);outline:2px solid var(--sun);outline-offset:0}
-textarea{min-height:140px;resize:vertical}
-.send{min-height:54px;border:0;background:var(--night);color:#fff;font:700 16px Inter,sans-serif;cursor:pointer;border-radius:999px;transition:background .2s,color .2s}
-.send:hover{background:var(--sun);color:var(--sun-ink)}
-.note{font-size:14px;color:var(--soft);margin:0}
-.err{color:#c0392b;font-size:14px;margin:0;min-height:1.2em}
-@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){.row{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band contact" id="contatti">
-  <div class="wrap">
-    <div class="rise">
-      <h2>Contatti</h2>
-      <p>Avete capi che aspettano un colore o una storia? Scriveteci il tipo di capo, la quantità e l'effetto che avete in mente: il resto lo costruiamo insieme.</p>
-      <div class="info"><b>Dove siamo</b><span>Via Colle 105, 80049 Somma Vesuviana (Napoli)</span></div>
-      <div class="info"><b>Email</b><a href="mailto:tacsrl.amministrazione@outlook.it">tacsrl.amministrazione@outlook.it</a></div>
-      <div class="info"><b>Seguiteci</b>
-        <div class="social">
-          <a href="https://www.instagram.com/tac_thefashionlaundry" target="_blank" rel="noopener">Instagram <span>@tac_thefashionlaundry</span></a>
-          <a href="https://www.tiktok.com/@lavanderia_industriale" target="_blank" rel="noopener">TikTok <span>@lavanderia_industriale</span></a>
-        </div>
-      </div>
-    </div>
-    <form id="form" novalidate class="rise">
-      <div class="row">
-        <label for="f-nome">Nome *<input id="f-nome" name="nome" autocomplete="name" required></label>
-        <label for="f-azienda">Azienda<input id="f-azienda" name="azienda" autocomplete="organization"></label>
-      </div>
-      <label for="f-email">Email *<input id="f-email" name="email" type="email" autocomplete="email" required></label>
-      <label for="f-msg">Messaggio *<textarea id="f-msg" name="messaggio" required placeholder="Es. 300 pantaloni denim, tintura nero e lavaggio vintage"></textarea></label>
-      <p class="err" id="err" role="alert"></p>
-      <button class="send" type="submit">Prepara l'email &rarr;</button>
-      <p class="note">Il pulsante apre il vostro programma di posta con il messaggio già scritto: basta premere Invia.</p>
-    </form>
-  </div>
-</section>
-
-<style>
-.foot{background:var(--twill),var(--night);color:#c9d3e0;font-size:15px;border-top:5px solid var(--sun)}
-.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px;padding:30px max(5vw,16px)}
-.foot b{color:#fff;font-family:Archivo,sans-serif;font-stretch:112%}
-.foot .firm{display:flex;align-items:center;gap:14px}
-.foot .firm img{width:60px;height:60px;flex:none}
-.foot .soc{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
-.foot .soc a{color:var(--sun);text-decoration:none;font-weight:600}
-.foot .soc a:hover{text-decoration:underline}
-@media(max-width:600px){.foot .firm{flex-direction:column;align-items:flex-start}}
-</style>
 <footer class="foot">
   <div class="wrap">
     <span class="firm"><img src="img/logo-256.png" alt="" width="60" height="60"><span><b>T.A.C. S.r.l.</b> – Lavanderia e tintoria industriale<br>The Fashion Laundry · Via Colle 105, 80049 Somma Vesuviana (Napoli), Italia · P. IVA 08637351217</span></span>
@@ -506,53 +93,13 @@ textarea{min-height:140px;resize:vertical}
   </div>
 </footer>
 
-<style>
-.music{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:6;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 18px 0 14px;border:2px solid var(--sun);border-radius:999px;background:var(--night);color:#fff;font:600 15px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 30px -12px rgba(0,0,0,.55)}
-.music svg{width:20px;height:20px;flex:none;color:var(--sun)}
-.music .bars{display:none;gap:2px;align-items:end;height:14px}
-.music .bars i{width:3px;background:var(--sun);height:5px;animation:eq 1.1s ease-in-out infinite}
-.music .bars i:nth-child(2){animation-delay:.25s}.music .bars i:nth-child(3){animation-delay:.5s}
-.music[aria-pressed=true] .bars{display:inline-flex}
-.music[aria-pressed=true] .note{display:none}
-@keyframes eq{0%,100%{height:4px}50%{height:14px}}
-</style>
 <button class="music" id="music" data-preset="lounge" data-src="audio/sottofondo.mp3" data-volume=".2" type="button" aria-pressed="false" aria-label="Attiva la musica di sottofondo">
   <svg class="note" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 18.5a2.5 2.5 0 1 1-2.5-2.5c.53 0 1.03.17 1.43.45V5.6l11-2.1v12.9a2.5 2.5 0 1 1-2.5-2.5c.53 0 1.03.17 1.43.45V7.2L9.93 8.8V18.5z"/></svg>
   <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
   <span id="music-label">Musica</span>
 </button>
 
-<script>
-{
-  const track = document.getElementById('track');
-  const step = dir => {
-    const fig = track.querySelector('figure');
-    const w = fig ? fig.getBoundingClientRect().width + 16 : 300;
-    track.scrollBy({ left: dir * w, behavior: 'smooth' });
-  };
-  document.getElementById('prev').addEventListener('click', () => step(-1));
-  document.getElementById('next').addEventListener('click', () => step(1));
-  track.addEventListener('keydown', e => {
-    if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
-    if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
-  });
-
-  const form = document.getElementById('form');
-  const err = document.getElementById('err');
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    const v = id => document.getElementById(id).value.trim();
-    const nome = v('f-nome'), azienda = v('f-azienda'), email = v('f-email'), msg = v('f-msg');
-    if (!nome || !email || !msg) { err.textContent = 'Compilate nome, email e messaggio.'; return; }
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { err.textContent = "Controllate l'indirizzo email."; return; }
-    err.textContent = '';
-    const subject = 'Richiesta dal sito' + (azienda ? ' – ' + azienda : '');
-    const body = msg + '\n\n' + nome + (azienda ? '\n' + azienda : '') + '\n' + email;
-    window.location.href = 'mailto:tacsrl.amministrazione@outlook.it?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-  });
-
-}
-</script>
+<script src="js/site.js"></script>
 <script src="js/music.js"></script>
 </body>
 </html>
