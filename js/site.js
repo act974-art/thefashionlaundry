@@ -68,10 +68,21 @@
     const show = b => {
       btns.forEach(x => x.setAttribute('aria-selected', x === b ? 'true' : 'false'));
       const sw = b.querySelector('.dot').getAttribute('style');
-      pan.innerHTML = '<div class="sw anim" style="' + sw + '" aria-hidden="true"></div>' +
+      /* Se ci sono foto vere del capo, si mostrano al posto del campione disegnato */
+      const ph = (b.dataset.photos || '').split('|').filter(Boolean);
+      const top = ph.length
+        ? '<div class="phs anim"><img src="' + ph[0] + '" alt="' + b.dataset.name + ': capo trattato in reparto">' +
+          (ph.length > 1 ? '<div class="th">' + ph.map((p, i) => '<button type="button" aria-label="Foto ' + (i + 1) + '"' + (i ? '' : ' aria-current="true"') + ' data-src="' + p + '"><img src="' + p + '" alt=""></button>').join('') + '</div>' : '') + '</div>'
+        : '<div class="sw anim" style="' + sw + '" aria-hidden="true"></div>';
+      pan.innerHTML = top +
         '<div class="txt"><h3>' + b.dataset.name + '</h3><p class="it">' + b.dataset.it + '</p><p>' + b.dataset.txt + '</p>' +
         (b.dataset.link ? '<a class="btn y" href="' + b.dataset.link + '">Guarda la puntata &rarr;</a> ' : '') +
         '<a class="btn o" href="contatti.html">Richiedi questo effetto</a></div>';
+      pan.querySelectorAll('.th button').forEach(t => t.addEventListener('click', () => {
+        pan.querySelector('.phs > img').src = t.dataset.src;
+        pan.querySelectorAll('.th button').forEach(x => x.removeAttribute('aria-current'));
+        t.setAttribute('aria-current', 'true');
+      }));
       if (window.innerWidth <= 860) pan.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'start' });
     };
     btns.forEach(b => b.addEventListener('click', () => show(b)));
