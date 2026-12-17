@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src https://tac-portale.thefashionlaundry.workers.dev; form-action 'none'; base-uri 'none'">
 <title>Area clienti – The Fashion Laundry (T.A.C.)</title>
 <style>
   *{box-sizing:border-box}
@@ -65,6 +66,7 @@
   .nota small{color:var(--grigio);display:block}
   .vuoto{text-align:center;color:var(--grigio);padding:24px}
   footer{color:var(--grigio);font-size:14px;text-align:center;padding:18px}
+  a{color:var(--blu);font-weight:bold}
   .nascosto{display:none}
 </style>
 </head>
@@ -86,6 +88,8 @@
       <button class="btn" type="submit">Entra</button>
     </form>
     <p class="sotto" style="margin-top:14px">Il codice d'accesso te lo comunica T.A.C. Se l'hai perso, chiamaci.</p>
+    <p class="sotto">Usiamo la tua email e i dati delle commesse solo per mostrarti l'avanzamento dei capi. Niente cookie, niente pubblicità.
+      <a href="https://thefashionlaundry.it/area-clienti-privacy.html" target="_blank" rel="noopener noreferrer">Informativa privacy</a></p>
   </section>
 
   <section id="area" class="nascosto">
@@ -99,7 +103,8 @@
     <p class="sotto" id="aggiornato"></p>
   </section>
 </main>
-<footer>Qui non compaiono prezzi né fatture. Le commesse consegnate restano visibili 60 giorni.</footer>
+<footer>Qui non compaiono prezzi né fatture. Le commesse consegnate restano visibili 60 giorni.<br>
+  <a href="https://thefashionlaundry.it/area-clienti-privacy.html" target="_blank" rel="noopener noreferrer">Informativa privacy</a></footer>
 
 <script>
 (function () {
