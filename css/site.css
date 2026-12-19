@@ -106,7 +106,8 @@ a{color:inherit}
 @media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* Riquadri con immagine o video che portano alle pagine */
-.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:1100px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .tile{position:relative;display:block;aspect-ratio:3/4;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;background:var(--night)}
 .tile img,.tile video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
 .tile:hover img,.tile:hover video{transform:scale(1.07)}
@@ -285,3 +286,9 @@ textarea{min-height:140px;resize:vertical}
 .scheda p{font-size:15px;line-height:1.5;color:var(--soft);margin:4px 0}
 .scheda b{color:var(--ink)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .scheda h3 small,:root:not([data-theme=light]) .schede summary span{color:var(--sun)}}
+
+/* Pagina Denim: collegamenti ai trattamenti */
+.dlinks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px;list-style:none;padding:0;margin:0}
+.dlinks a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:58px;padding:0 20px;border:1.5px solid rgba(255,255,255,.25);border-radius:14px;color:#fff;text-decoration:none;font-weight:600;font-size:17px;transition:border-color .2s,color .2s}
+.dlinks a span{color:var(--sun)}
+.dlinks a:hover{border-color:var(--sun);color:var(--sun)}
