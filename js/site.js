@@ -49,13 +49,20 @@
   const portrait = () => window.innerHeight > window.innerWidth;
   vids.forEach(v => {
     v.muted = true; v.playsInline = true; v.loop = true;
-    v.src = portrait() && v.dataset.p ? v.dataset.p : v.dataset.l;
-    if (still) { v.removeAttribute('autoplay'); return; }
+    v.removeAttribute('autoplay');
   });
+  /* Il file si scarica solo quando il video sta per entrare nello schermo.
+     Chi ha chiesto meno animazioni vede l'immagine ferma e non scarica niente. */
+  const carica = v => { if (!v.src) v.src = portrait() && v.dataset.p ? v.dataset.p : v.dataset.l; };
   if ('IntersectionObserver' in window && !still) {
+    const lo = new IntersectionObserver(entries => entries.forEach(en => {
+      if (!en.isIntersecting) return;
+      carica(en.target); lo.unobserve(en.target);
+    }), { rootMargin: '300px 0px' });
+    vids.forEach(v => lo.observe(v));
     const vo = new IntersectionObserver(entries => entries.forEach(en => {
       const v = en.target;
-      if (en.isIntersecting) { const p = v.play(); if (p) p.catch(() => {}); } else v.pause();
+      if (en.isIntersecting) { carica(v); const p = v.play(); if (p) p.catch(() => {}); } else v.pause();
     }), { threshold: .1 });
     vids.forEach(v => vo.observe(v));
   }
@@ -66,7 +73,7 @@
   if (list && pan) {
     const btns = [...list.querySelectorAll('button')];
     const show = b => {
-      btns.forEach(x => x.setAttribute('aria-selected', x === b ? 'true' : 'false'));
+      btns.forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
       const sw = b.querySelector('.dot').getAttribute('style');
       /* Se ci sono foto vere del capo, si mostrano al posto del campione disegnato */
       const ph = (b.dataset.photos || '').split('|').filter(Boolean);
@@ -75,7 +82,7 @@
           (ph.length > 1 ? '<div class="th">' + ph.map((p, i) => '<button type="button" aria-label="Foto ' + (i + 1) + '"' + (i ? '' : ' aria-current="true"') + ' data-src="' + p + '"><img src="' + p + '" alt=""></button>').join('') + '</div>' : '') + '</div>'
         : '<div class="sw anim" style="' + sw + '" aria-hidden="true"></div>';
       pan.innerHTML = top +
-        '<div class="txt"><h3>' + b.dataset.name + '</h3><p class="it">' + b.dataset.it + '</p>' +
+        '<div class="txt"><h2>' + b.dataset.name + '</h2><p class="it">' + b.dataset.it + '</p>' +
         (b.dataset.come
           ? '<dl class="def"><dt>Come si fa</dt><dd>' + b.dataset.come + '</dd><dt>Effetto</dt><dd>' + b.dataset.eff + '</dd></dl>' +
             '<ul class="tags">' + b.dataset.tipo.split('|').map(x => '<li>' + x + '</li>').join('') + '</ul>'
